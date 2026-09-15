@@ -1,71 +1,66 @@
 # FoodieHub
 
-A modern food discovery and ordering-style web application built with Next.js and React. The project focuses on restaurant discovery, cuisine browsing, restaurant detail pages, and a responsive user experience.
+A modern food-discovery web application built with Next.js and React. The project focuses on restaurant discovery, cuisine browsing, restaurant detail pages, and a polished responsive interface.
 
 ## Features
 
-- Restaurant discovery and featured restaurants
+- Restaurant discovery
 - Cuisine browsing
+- Search-oriented homepage
+- Featured restaurants
 - Restaurant detail pages
-- Search-oriented homepage experience
 - Responsive UI
 - Dark/light theme support
-- Animated interactions with Framer Motion
+- Framer Motion animations
 - Reusable React components
-- Restaurant and cuisine data models
 
 ## Tech Stack
 
-- Next.js
-- React
+- Next.js 13
+- React 18
 - TypeScript
 - Tailwind CSS
 - Framer Motion
 - Lucide React
 - Radix UI
 - Recharts
+- Firebase dependencies for future application services
 
-## Project structure
+## Project Structure
 
 ```text
 FoodieHub/
-├── app/          # Next.js application routes and pages
+├── app/          # Next.js routes and pages
 ├── components/   # Reusable UI components
 ├── contexts/     # Shared application state
 ├── data/         # Restaurant and cuisine data
-├── hooks/        # Reusable React hooks
-├── lib/          # Utility functions
+├── hooks/        # Reusable hooks
+├── lib/          # Utilities
 └── public/       # Static assets
 ```
 
-## Running locally
+## Running Locally
 
 ```bash
+git clone https://github.com/majordevbhargav/FoodieHub.git
+cd FoodieHub
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
+Open `http://localhost:3000`.
 
-## Learning purpose
+## Product Direction
 
-This project is part of my progression from basic web development toward modern frontend and full-stack engineering. It gives me practice with component architecture, routing, responsive interfaces, reusable data models, animation, and modern React patterns.
+The current application is primarily a frontend experience. A fuller product could add authentication, real restaurant/menu data, persistent carts, ordering, payments, restaurant-owner workflows, location-aware discovery, and production monitoring.
 
-## Future direction
+## Learning Value
 
-- Real authentication
-- Restaurant and menu backend
-- Persistent database
-- Cart and order management
-- Payment integration
-- Restaurant owner dashboard
-- Location-aware restaurant discovery
-- Deployment and production monitoring
+FoodieHub is also a practical exercise in component architecture, routing, responsive UI, data-driven rendering, animation, and modern React/Next.js development.
 
 ## Author
 
 **Dev Bhargav**
 
-GitHub: https://github.com/majordevbhargav
-
-LinkedIn: https://www.linkedin.com/in/devbhargav100
+- GitHub: https://github.com/majordevbhargav
+- LinkedIn: https://www.linkedin.com/in/devbhargav100
